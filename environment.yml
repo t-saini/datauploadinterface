@@ -1,0 +1,7 @@
+name: data_upload
+channels:
+  - bioconda
+  - defaults
+dependencies:
+  - python=3.11
+prefix: /opt/anaconda3/envs/data_upload
